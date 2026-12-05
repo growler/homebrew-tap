@@ -10,19 +10,19 @@ class Docbake < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/growler/docbake/releases/download/v0.4.0/docbake-darwin-arm64.tar.gz"
-      sha256 "4639c82a5ce26f7318d7d1a0582bf42be08be79f0d9233da275fd82a49c28143"
+      url "https://github.com/growler/docbake/releases/download/v0.4.1/docbake-darwin-arm64.tar.gz"
+      sha256 "22307adbc1e9c98a99c3e6a91e706a62fd52b08bf727ad4555fd88c806127b38"
     end
     on_intel do
-      url "https://github.com/growler/docbake/releases/download/v0.4.0/docbake-darwin-amd64.tar.gz"
-      sha256 "9d9c34917f7040656648ed7558dc19df6abffd8ab52d89f889f451e14dcfa726"
+      url "https://github.com/growler/docbake/releases/download/v0.4.1/docbake-darwin-amd64.tar.gz"
+      sha256 "dd37a6cdace984e609023502c3801f350a9a0a466f91105aa306fbba486ecbbf"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/growler/docbake/releases/download/v0.4.0/docbake-linux-amd64.tar.gz"
-      sha256 "d92edefc2f270255e10f467c8d3b71e5d80bde97cb885839fa46553d481064ea"
+      url "https://github.com/growler/docbake/releases/download/v0.4.1/docbake-linux-amd64.tar.gz"
+      sha256 "6534f66692f43f9be4cd23b1d3b76b7c0106f3dc72e28dce13347691099657ee"
     end
   end
 
