@@ -1,8 +1,8 @@
 class Ostrya < Formula
   desc "OSTree repository tool in pure Rust"
   homepage "https://github.com/growler/ostrya"
-  url "https://github.com/growler/ostrya/releases/download/v0.21.0/ostrya-darwin-arm64.tar.gz"
-  sha256 "6c71a9c27acb2772bbe3813909a9c85a14f8851d1d4c8148df4a234e40cdb09f"
+  url "https://github.com/growler/ostrya/releases/download/v0.22.0/ostrya-darwin-arm64.tar.gz"
+  sha256 "4f81a31d530d09d323ad431e9dd00f3643fb4ef2fc5fa0f678e63deff1c441ac"
   license "MIT"
 
   depends_on arch: :arm64
